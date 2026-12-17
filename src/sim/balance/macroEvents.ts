@@ -162,6 +162,81 @@ export const MACRO_EVENTS = {
   },
   budgetEatsSubsidy: { weight: 0.8, inputRise: 0.09, fromYear: 3, once: true },
   blameTheChillies: { weight: 1.5, inputFactor: 1.02, days: { min: 20, max: 20 } },
+  foodOverDegrees: {
+    weight: 2,
+    tbsFactor: 1.08,
+    wageFactor: 0.9,
+    days: { min: 120, max: 180 },
+  },
+
+  // ── The Vice President's exit ─────────────────────────────────────────
+  vpResignation: {
+    weight: 1.5,
+    tbsFactor: 0.9,
+    attentionDecayFactor: 1.6,
+    days: { min: 30, max: 45 },
+    once: true,
+  },
+  vpPlaysFta6: {
+    weight: 1.5,
+    attentionScale: 0.5,
+    calm: true,
+    days: { min: 5, max: 7 },
+    once: true,
+    after: 'vpResignation',
+  },
+
+  // ── The rhinos of Ujung Kelor, and the gold under them ────────────────
+  rhinoRelocation: {
+    weight: 1.5,
+    landFactor: 1.15,
+    attentionDecayFactor: 1.4,
+    days: { min: 90, max: 150 },
+    once: true,
+  },
+  krakatelorAnswers: {
+    weight: 1,
+    attentionScale: 0.75,
+    attentionDecayFactor: 2,
+    days: { min: 7, max: 14 },
+    once: true,
+  },
+  brotherInsistsGold: {
+    weight: 1.2,
+    landFactor: 1.2,
+    attention: 6,
+    days: { min: 90, max: 150 },
+    once: true,
+  },
+  fuelMinistryLeak: {
+    weight: 1.2,
+    attention: 12,
+    settleFactor: 1.5,
+    days: { min: 60, max: 90 },
+    once: true,
+  },
+
+  // ── The President, the experts and the young ──────────────────────────
+  expertsAreStupid: {
+    weight: 1.5,
+    inputFactor: 1.1,
+    attentionDecayFactor: 1.6,
+    days: { min: 90, max: 150 },
+  },
+  faizEndorsesBrother: {
+    weight: 1.2,
+    tbsFactor: 1.06,
+    attentionDecayFactor: 1.5,
+    days: { min: 60, max: 90 },
+    once: true,
+  },
+  genZHadEnough: {
+    weight: 1.5,
+    attention: 10,
+    attentionDecayFactor: 0.5,
+    days: { min: 90, max: 150 },
+    once: true,
+  },
 
   // ── Mulyonows in Japan, and what is under it ──────────────────────────
   osakaCulvert: { weight: 1, attentionDecayFactor: 3, days: { min: 7, max: 7 }, once: true },
