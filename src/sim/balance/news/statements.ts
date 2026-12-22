@@ -364,6 +364,149 @@ export const STATEMENTS: Record<string, NewsTemplate> = {
     ],
     effects: ['Shop prices up a little'],
   },
+  'macro.foodOverDegrees': {
+    lane: 'government',
+    severity: 'notice',
+    cooldownDays: 200,
+    titles: [
+      'President Wowowski: "a degree is not important, what matters is eating"',
+      'Palace puts food before university: "Sarjana itu tidak penting, yang penting MAKAN"',
+    ],
+    bodies: [
+      'Speaking at the national planning meeting, the President said the country has produced enough graduates and will now feed everyone. The cooking oil for that is paid at the mill gate, and the young have stopped applying to university to go nyawit instead.',
+    ],
+    effects: ['TBS up', 'Wages down'],
+  },
+
+  // ── The Vice President's exit ─────────────────────────────────────────
+  'macro.vpResignation': {
+    lane: 'government',
+    severity: 'warning',
+    cooldownDays: 9999,
+    titles: [
+      'Vice President submits three resignation letters at once',
+      'The deputy president has had enough, and says so in writing, three times',
+    ],
+    bodies: [
+      'No one in the palace has said which letter it accepted. Until someone does, the market is nervous and every ministry is too busy with the succession to look at estates.',
+    ],
+    effects: ['TBS down', 'The authorities forget faster'],
+  },
+  'macro.vpPlaysFta6': {
+    lane: 'government',
+    severity: 'info',
+    cooldownDays: 9999,
+    titles: [
+      'Vice President retires to play FTA 6 full time',
+      'The deputy president leaves office, logs on, and does not come back',
+    ],
+    bodies: [
+      'He told the press he had waited long enough and that the country can run itself. It is trying to now, which means, for a few days, no one is reading the reports from the district.',
+    ],
+    effects: ['Half the suspicion against you evaporates', 'The country holds its breath'],
+    chronicle: true,
+  },
+
+  // ── The rhinos of Ujung Kelor, and the gold under them ────────────────
+  'macro.rhinoRelocation': {
+    lane: 'government',
+    severity: 'notice',
+    cooldownDays: 9999,
+    titles: [
+      "President's brother moves every rhino out of Ujung Kelor, fearing Krakatelor will blow",
+      'Rhinos evacuated from the national park on palace orders',
+    ],
+    bodies: [
+      'The volcano has not erupted. The rhinos, the brother explained, are simply being moved to safety, and the empty park is simply available now. Land agents in {region} understood the second part immediately.',
+    ],
+    effects: ['Land dearer', 'The authorities forget faster'],
+    chronicle: true,
+  },
+  'macro.krakatelorAnswers': {
+    lane: 'natural',
+    severity: 'info',
+    cooldownDays: 9999,
+    titles: [
+      'Krakatelor, asked about the rhinos, replies: "GW LAGI, GW LAGI..."',
+      'The volcano has one repeated answer for the palace',
+    ],
+    bodies: [
+      'Nobody had asked the volcano. It answered anyway, and the whole country stopped to watch the mountain post all night. Nobody is looking at your estate while it types.',
+    ],
+    effects: ['Suspicion against you eases', 'The authorities forget faster'],
+    chronicle: true,
+  },
+  'macro.brotherInsistsGold': {
+    lane: 'government',
+    severity: 'warning',
+    cooldownDays: 9999,
+    titles: [
+      "President's brother insists the rhinos must go, this time for the tycoon Bezoz Jeff",
+      'The evacuation now has a buyer, and the buyer is not a zoo',
+    ],
+    bodies: [
+      'The brother has stopped mentioning the volcano. He now says the park is wasted on rhinos, and the request, everyone has noticed, came from Bezoz Jeff. Land around {region} is being priced for something heavier than palm.',
+    ],
+    effects: ['Land dearer', 'Attention rises'],
+    chronicle: true,
+  },
+  'macro.fuelMinistryLeak': {
+    lane: 'government',
+    severity: 'warning',
+    cooldownDays: 9999,
+    titles: [
+      'Energy Ministry accidentally publishes the gold map under Ujung Kelor',
+      "BehLOL's office leaks the survey nobody was supposed to see",
+    ],
+    bodies: [
+      'A slide left on a projector, a reporter in the room, and now everyone knows why the rhinos really moved. Offices in {region} are suddenly very careful about who they are seen taking money from.',
+    ],
+    effects: ['Attention rises', 'The coordination fee is dearer'],
+    chronicle: true,
+  },
+
+  // ── The President, the experts and the young ──────────────────────────
+  'macro.expertsAreStupid': {
+    lane: 'government',
+    severity: 'warning',
+    cooldownDays: 200,
+    titles: [
+      'President Wowowski to the experts: "KALIAN SAKING PINTERNYA, JADI GOBLOK!"',
+      'Palace: the faculty and the institutions are not respected, and not needed',
+    ],
+    bodies: [
+      'The President told the assembled experts that their cleverness had made them stupid, then added that he does not respect the faculty or its institutions. The people who check the numbers have taken the hint and gone quiet, and the suppliers have repriced.',
+    ],
+    effects: ['Shop prices up', 'The authorities forget faster'],
+  },
+  'macro.faizEndorsesBrother': {
+    lane: 'government',
+    severity: 'info',
+    cooldownDays: 9999,
+    titles: [
+      "University student Faiz: only Wowowski's brother should be Vice President",
+      'A student explains why the brother, and no one else, fits the office',
+    ],
+    bodies: [
+      '"Menurut saya tidak ada yang cocok menjadi Wakil Presiden selain adik Wowowski," Faiz said, "karena dengan ambisi mereka untuk menanam SAWIT dan menghancurkan negara itu biar lebih baik lagi." The market has decided this is good for palm.',
+    ],
+    effects: ['TBS up', 'The authorities forget faster'],
+    chronicle: true,
+  },
+  'macro.genZHadEnough': {
+    lane: 'government',
+    severity: 'warning',
+    cooldownDays: 9999,
+    titles: [
+      'Nine in ten young people say they have had enough of the President and the boomers',
+      'A survey finds the generations have stopped speaking the same language',
+    ],
+    bodies: [
+      "The poll says ninety per cent of the young have had enough of the President's way of thinking. The government's answer is to watch everything more closely, and {region} is on the list.",
+    ],
+    effects: ['Attention rises', 'The authorities forget more slowly'],
+    chronicle: true,
+  },
 
   // ── Mulyonows in Japan, and what is under it ──────────────────────────
   'macro.osakaCulvert': {
